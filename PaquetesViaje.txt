@@ -1,0 +1,5 @@
+1,Bogota,324,10
+2,Londres,672,8
+3,Cartagena,890,6
+4,Madrid,789,6
+5,Barcelona,974,9
